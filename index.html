@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurante Ramírez</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🍽 Restaurante Ramírez</h1>
+        <p>Sistema de reservas</p>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- FORMULARIO -->
+        <section class="formulario">
+
+            <h2>Nueva Reserva</h2>
+
+            <input type="text" id="nombre" placeholder="Nombre completo">
+
+            <input type="text" id="telefono" placeholder="Teléfono">
+
+            <input type="email" id="correo" placeholder="Correo electrónico">
+
+            <input type="number" id="personas" placeholder="Número de personas">
+
+            <input type="datetime-local" id="fecha">
+
+            <select id="mesa">
+                <option value="">Selecciona una mesa</option>
+            </select>
+
+            <textarea id="comentario" placeholder="Comentario adicional"></textarea>
+
+            <button onclick="guardarReserva()">
+                Guardar reserva
+            </button>
+
+        </section>
+
+        <!-- MESAS -->
+        <section class="mesas">
+
+            <h2>Mesas disponibles</h2>
+
+            <div class="gridMesas" id="gridMesas"></div>
+
+        </section>
+
+    </main>
+
+    <!-- RESERVAS -->
+    <section class="reservas">
+
+        <h2>Reporte de reservas</h2>
+
+        <div id="listaReservas"></div>
+
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
